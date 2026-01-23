@@ -1,8 +1,8 @@
 08
 
 # Keluar
-	## Tanpa save = :q
-	## save = :wq
+	- Tanpa save = :q
+	- save = :wq
 
 # Write (save)
     - :w                => Write (save)
@@ -10,22 +10,22 @@
     - :saveas new.txt   => Tiap write, disimpan ke file baru new.txt
 
 # Delete
-	## x   => Huruf di kursor
-    ## 2x  => Hapus 2 huruf
- 	## dw  => Kata
-	## d$  => To the end of the line
-	## d2w => Hapus sampe awal 2 kata di depan
-	## dd  => Whole line
-    ## J   => Delete line break 
+	- x   => Huruf di kursor
+    - 2x  => Hapus 2 huruf
+ 	- dw  => Kata
+	- d$  => To the end of the line
+	- d2w => Hapus sampe awal 2 kata di depan
+	- dd  => Whole line
+    - J   => Delete line break 
 
 # Insert 
-	## i => insert sebelum kursor
-    ## o => insert ke line baru di bawah kursor
-    ## O => insert ke line baru di atas kursor 
+	- i => insert sebelum kursor
+    - o => insert ke line baru di bawah kursor
+    - O => insert ke line baru di atas kursor 
 
 # Append
-	## a => Append setelah kursor
-	## A => Append di belakang line
+	- a => Append setelah kursor
+	- A => Append di belakang line
 
 # Motion
 	- w => ke huruf awal dari kata berikutnya
@@ -37,16 +37,16 @@
 
 # Undo
     Undo untuk ke versi terakhir setelah masuk mode Normal 
-	## kek ctrl+z = u || :u = kek ctrl+z
-	## dibalikin ke kondisi semula, restore line = U
+	- kek ctrl+z = u || :u = kek ctrl+z
+	- dibalikin ke kondisi semula, restore line = U
 
 # Redo
-    ## ctrl + r => redo
+    - ctrl + r => redo
 
 # Put
-	## munculin yg barusan di delete = p 
-	## kalo delete huruf, p akan naro huruf setelah kursor
-	## kalo delete line, p akan naro line dibawah kursor
+	- munculin yg barusan di delete = p 
+	- kalo delete huruf, p akan naro huruf setelah kursor
+	- kalo delete line, p akan naro line dibawah kursor
 
 # Replace
 	- r     => replace huruf di kursor. Setelah replace otomatis langsung masuk ke normal mode lagi.
@@ -85,14 +85,14 @@
 
 # Pindah ke character
     find bisa digunakan untuk pindah ke karakter yang ada di dalam baris
-    ## fa => pindah ke huruf 'a' yang ada di sebelah kanan kursor.
-    ## 3fa => pindah ke huruf 'a' ke-3 yang ada disebelah kanan kursor.
-    ## Fa => pindah ke huruf 'a' yang ada di sebelah kiri kursor.
-    ## ta => pindah ke sebelum huruf 'a' yang ada di sebelah kanian kursor.
-    ## Ta => pindah ke sebelum huruf 'a' yang ada di sebelah kiri kursor.
+    - fa => pindah ke huruf 'a' yang ada di sebelah kanan kursor.
+    - 3fa => pindah ke huruf 'a' ke-3 yang ada disebelah kanan kursor.
+    - Fa => pindah ke huruf 'a' yang ada di sebelah kiri kursor.
+    - ta => pindah ke sebelum huruf 'a' yang ada di sebelah kanian kursor.
+    - Ta => pindah ke sebelum huruf 'a' yang ada di sebelah kiri kursor.
 
 # Matching bracket [] {} ()
-    ## %  => Pindah ke matching parenthesis.
+    - %  => Pindah ke matching parenthesis.
     Jika kursor lagi bukan di bracket, kursor akan pindah ke bracket pertama
 
 # Marks
@@ -109,18 +109,18 @@
     - ]         => end of the last change
 
 # Scroll
-    ## ctrl + U => scroll setengah layar ke atas
-    ## ctrl + D => scroll setengah layar ke bawah
-    ## ctrl + E => scroll bawah
-    ## ctrl + Y => scroll atas
+    - ctrl + U => scroll setengah layar ke atas
+    - ctrl + D => scroll setengah layar ke bawah
+    - ctrl + E => scroll bawah
+    - ctrl + Y => scroll atas
 
 # Search 
-	## /              => Mencari, forward direction
-	## ?              => Mencari, backward direction
+	- /              => Mencari, forward direction
+	- ?              => Mencari, backward direction
 	** untuk n dan N harus tekan enter dulu setelah mencari dengan ?  atau / **
-	## n              => hasil pencarian selanjutnya [ / bawah-kanan, ? atas-kiri]
-	## N              => hasil pencarian selanjutnya, tapi arah berlawanan [ / atas-kiri, ? bawah-kanan]
-	## ctrl + o       => balik ke posisi kursor sebelum kita neken / atau ?
+	- n              => hasil pencarian selanjutnya [ / bawah-kanan, ? atas-kiri]
+	- N              => hasil pencarian selanjutnya, tapi arah berlawanan [ / atas-kiri, ? bawah-kanan]
+	- ctrl + o       => balik ke posisi kursor sebelum kita neken / atau ?
     - :set ignorecase => tidak peduli mau upper atau lower case
     - :set noignorecase => case sensitive
     - *                 => taro di atas kata, kata itu akan di-search. 
@@ -130,7 +130,7 @@
     - /the\<            => cari kata yang awalannya "the"
     - /\<the\>          => exact "the", "there" "these" ga kepilih
 
-## More search pattern
+## search pattern
     Vim pakai regex untuk search.
     - /^the             => cari semua 'the' yg ada di awal kalimat
     - /the$             => cari semua 'the' yg ada di akhir kalimat
@@ -139,39 +139,47 @@
     - /ter\.            => cari kata yang ada "ter."
 
 # Match 
-	## % = Mencari pasangan (), {}, dan [] 
+	- % => pasangan (), {}, dan [] 
 
 # Subtitute
-	## Mengganti kata di baris
-	## Conso:
+	- Mengganti kata di baris
+	- Conso:
 	1) :s/thee/the
-		## Mengganti thee dengan the
-		## hanya mengganti thee PERTAMA
+		- Mengganti thee dengan the
+		- hanya mengganti thee PERTAMA
 	
 	2) :s/thee/the/g
-		## Mengganti thee dengan the
-		## Mengganti SEMUA thee YANG ADA DI BARIS TERSEBUT
+		- Mengganti thee dengan the
+		- Mengganti SEMUA thee YANG ADA DI BARIS TERSEBUT
 
 	3) :1,3s/thee/the/g
-		## Mengganti thee dengan the di line 1-3
+		- Mengganti thee dengan the di line 1-3
+
+    4) :5,$s/thee/the/g
+        - Mengganti thee dengan the di line 5 sampai akhir file
 	
 	4) :%s/thee/the/g
-		## Mengganti thee dengan the di semua baris
+		- Mengganti thee dengan the di semua baris
 	
 	5) :%s/thee/the/gc
-		## sama kek nomor 4, bedanya ada prompt buat y or no
+		- sama kek nomor 4, bedanya ada prompt buat y or no
+
+    ## Flags:
+    - g     => global, mengganti semua kata yang dicari.
+    - c     => confirm, prompt yes or no
+    - i     => Ignore case-sensitive
 
 # External Command
-	## :!external_command = Eksekusi shell command di vim
-	## Conso:
-		## :!ls
-		## :!cd
+	- :!external_command = Eksekusi shell command di vim
+	- Conso:
+		- :!ls
+		- :!cd
 
 # Save 
-	## :w = save file 
-	## :w nama_baru = Kek save as. Buat copyan file yang lagi dibuka dengan nama yang lain. Saat save as ini, vim masih ngebuka file yang lama.
-	## Kalau mau buka nama_baru, harus keluar dulu dari vim, trus buka file nama_baru.
-	## file nama_baru di save sesuai dengan posisi folder  sebelum eksekusi command buat buka file pake vim. Conso:
+	- :w = save file 
+	- :w nama_baru = Kek save as. Buat copyan file yang lagi dibuka dengan nama yang lain. Saat save as ini, vim masih ngebuka file yang lama.
+	- Kalau mau buka nama_baru, harus keluar dulu dari vim, trus buka file nama_baru.
+	- file nama_baru di save sesuai dengan posisi folder  sebelum eksekusi command buat buka file pake vim. Conso:
 		1) Lagi di folder ~. Trus langsung buka file 'nvim Documents/programming/tutor/neovim/shorcut'. 
 		   Maka kalo kita save file nama_baru, kesimpennya di ~.
 		
@@ -179,18 +187,18 @@
 		   Maka file nama_baru kesimpen di Documents/programming/tutor/neovim
 			
 # Visual Selection
-	## v = block baris / kata yang diinginkan
-	## setelah itu, pencet : untuk masukkan command, conso:
-		## :w nama_baru = untuk ngesave bagian yang diselect ke file nama_baru
-		## :d || :x = delete bagian yang diblock
+	- v = block baris / kata yang diinginkan
+	- setelah itu, pencet : untuk masukkan command, conso:
+		- :w nama_baru = untuk ngesave bagian yang diselect ke file nama_baru
+		- :d || :x = delete bagian yang diblock
 
 # Retrieve (Mengambil)
-	## Bisa mengambil isi sebuah file atau output dari command, lalu dimasukkan ke dalam file yang lagi dibuka.
-	## Yang diambil akan dimasukkan ke bawah kursor.
-	## :r nama_file = ambil isi nama_file, Conso:
+	- Bisa mengambil isi sebuah file atau output dari command, lalu dimasukkan ke dalam file yang lagi dibuka.
+	- Yang diambil akan dimasukkan ke bawah kursor.
+	- :r nama_file = ambil isi nama_file, Conso:
 		':r Test'
 
-	## :r !command_shell = ambil output dari command, conso:
+	- :r !command_shell = ambil output dari command, conso:
 		':r !ls'
 
 # Insert Line
