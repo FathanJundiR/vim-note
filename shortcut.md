@@ -261,7 +261,7 @@
 # ===== Copy Text Between Files =====
     > Copy paste kayak biasa. Buka file pakai :edit
 
-# Register
+## Register
     > Ini berguna ketika ingin copy banyak tempat sekaligus.
     > Register adalah tempat vim menaruh Text
     > Dari a-z
@@ -269,19 +269,56 @@
     - "lp       => Paste register "l"
     - "wdaw     => Delete kata yang ada di register "w"
 
-# Append File
+## Append File
     - :write >> yah.txt => Copy current file, append ke yah.txt
 
 # ===== Viewing File =====
     - nvim -R readme.txt => Read-only mode
     - :w!                => Paksa write pas mode read-only
     - nvim -M readme.txt => Force read-only, ga bisa di write
+
 # ===== Split =====
-    - :split    => Split window
-    - :split two.c => Window baru ngebuka file two.c
-    - :close    => Close window
-    - :only     => Close all window kecuali yang lagi dibuka
-    - ctrl + w  => jump window
+    - :split        => Split window horizontal
+    - :split two.c  => Window baru ngebuka file two.c
+    - :vsplit two.c => Window baru ngebuk file two.c secara vertical
+    - :3split two.c => Window baru dengan height 3 line ngebuka file two.c
+
+    - :close        => Close window
+    - :only         => Close all window kecuali yang lagi dibuka
+    - :new          => Buka window di file kosong
+    
+## Moving Between Windows
+    KEY COMBINATION BUAT NVIM, NVCHAD JUGA BISA PAKE
+    NVCHAD PUNYA KEY COMBINATIONNYA SENDIRI 
+    - ctrl+w+motion(hjkl)   => Pindah window
+    - ctrl + w  t           => Pindah ke top window  
+    - ctrl + w  b           => Pindah ke bottom window
+
+## Moving Windows
+    - ctrl + w MOTION(H,J,K,L)         => Pindahin current window ke ujung sesuai motion dan full width
+
+## Commands for All Windows
+    - wall  => Save changes semua window
+    - qall  => Quit semua window. Tapi kalo ada unsaved changes, vim ga ketutup dan cursor ke window unsaved changes itu.
+    - wqall => Save Quit semua windows.
+    - qall! => Discard changes dan quit.
+
+# ===== Diff =====
+    Misal kita punya file main.c, kita edit menggunakan vim.
+    :edit main.c
+
+    Lalu kita ingin melihat perbedaan sebelum dan sesudah diedit (main.c masih dibuka di vim).
+    - horizontal split:
+        :diffsplit main.c~
+    - vertical split:
+        :vertical diffsplit main.c~
+
+PELAJARIN LAGI MODUL 8 WOK, HARUS DICOBAIN INI MAH. LIER ANYNG WKWK
+MODUL 9 SKIP
+
+
+
+
 # ===== NVCHAD =====
 space => leader key, permulaan dari shortcut
 space + c + h => cheatshee
