@@ -1,4 +1,4 @@
-08
+10
 
 # Keluar
 	- Tanpa save = :q
@@ -265,6 +265,7 @@
     > Ini berguna ketika ingin copy banyak tempat sekaligus.
     > Register adalah tempat vim menaruh Text
     > Dari a-z
+    - "         => Specify register for some operations
     - "l3yy     => Copy 3 baris dan taruh di register "l"
     - "lp       => Paste register "l"
     - "wdaw     => Delete kata yang ada di register "w"
@@ -316,8 +317,36 @@
 PELAJARIN LAGI MODUL 8 WOK, HARUS DICOBAIN INI MAH. LIER ANYNG WKWK
 MODUL 9 SKIP
 
+# ===== Making big changes | Mod.10 ======
 
+## Record and Playback Commands
+    - qa    => record macro, save ke register 'a'
+    - q     => stop record
+    - 3@a   => jalanin macro regis:ter 'a' 3 kali
+    - @@    => jalanin register yang terakhir dipakai
+    
+## Editing Register
+    - "np   => paste isi register 'n' ke current file
+    - "ny$  => copy baris ke register 'n' 
 
+## Append Register
+    - qC    => Record macro, append ke register 'c'
+
+## Subtitution
+    :[range]subtitute/from/to/[flags]
+    from adalah pattern, bisa pakai regex
+    - :s/teacher/guru       => Ganti first occurance "teacher" dengan "guru" di current line
+    - :%s/teacher/guru      => Ganti first occurance "teacher" dengan "guru" di semua line
+    - :%s/teacher/guru/g    => Ganti semua occurance "teacher" dengan "guru" di semua line
+    - :%s/teacher/guru/c    => Ganti first occurance "teacher" dengan "guru" di semua line dengan confirmation
+        Answers:
+            y   => yes
+            n   => no
+            a   => All; apply ke semua tanpa confirmation lagi
+            q   => Quit; Ga jadi
+            l   => Last; apply, lalu quit
+    - :%/^the/these/        => Ganti semua "the", kalau "the"nya ada di awal baris
+    - :s/\/ini/\/awa        => Ganti "/ini" dengan "/ana"
 
 # ===== NVCHAD =====
 space => leader key, permulaan dari shortcut
@@ -359,3 +388,4 @@ space + r + n => relative line number
 directory: `~/.config/nvim/lua`
 `chadrc.lua` => customize default config nvchad. Digunakan untuk merubah plugin dan option nvchad.
 `options.lua` => customize neovim options and commands. Digunakan untuk merubah settingan neovim.
+
